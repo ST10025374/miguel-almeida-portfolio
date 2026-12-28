@@ -1,0 +1,338 @@
+
+export type Language = 'en' | 'pt'
+
+export const content = {
+  en: {
+    nav: ['About', 'Experience', 'Projects', 'Skills', 'Contact'],
+    eyebrow: 'TECHNOLOGY · IMPLEMENTATION · DELIVERY',
+    headline: 'Building technology.\nCreating solutions.',
+    intro: 'I am Miguel Almeida — a multidisciplinary IT professional connecting software development, technology implementation and project delivery.',
+    cta: 'Explore my work',
+    contact: 'Get in touch',
+    location: 'Based in Luanda, Angola',
+    available: 'Open to meaningful opportunities',
+
+    aboutLabel: 'ABOUT ME',
+    aboutTitle: 'Technology meets execution.',
+    aboutText: 'My background combines software development, technical implementation and project delivery. Having studied and worked in South Africa, I developed a practical approach to solving problems, building digital solutions and supporting technology-driven projects.',
+    aboutText2: 'I enjoy working across different areas of technology — from developing applications and websites to implementing infrastructure, coordinating activities and helping projects move from planning to execution.',
+    focusTitle: 'WHAT I DO',
+    focus: [
+      { title: 'Software Development', text: 'Building web applications, APIs and digital solutions.' },
+      { title: 'IT Implementation', text: 'Configuring, testing and preparing technology infrastructure.' },
+      { title: 'Project Support', text: 'Supporting delivery, documentation, coordination and execution.' },
+    ],
+
+    experienceLabel: 'CAREER JOURNEY',
+    experienceTitle: 'Experience & education',
+    experience: [
+      {
+        role: 'Mid-Level PMO Technician',
+        company: 'SINFIC',
+        location: 'Luanda, Angola',
+        date: 'Jul 2026 — Present',
+        description: 'Assume greater ownership and autonomy in technical implementation activities and project delivery support.',
+        bullets: [
+          'Configure, prepare and validate network infrastructure and communication equipment.',
+          'Execute technical tests, troubleshoot issues and assess equipment readiness before deployment.',
+          'Develop technical procedures, installation guides and user documentation.',
+          'Monitor project activities, milestones, dependencies, risks and deliverables.',
+        ],
+      },
+      {
+        role: 'Junior PMO Technician',
+        company: 'SINFIC',
+        location: 'Luanda, Angola',
+        date: 'May 2026 — Jul 2026',
+        description: 'Supported technology-driven project activities, contributing to technical implementation and project documentation.',
+        bullets: [
+          'Assisted with equipment configuration, preparation and deployment.',
+          'Supported technical testing and connectivity verification.',
+          'Contributed to installation documentation and user instructions.',
+          'Assisted in monitoring project progress and deliverables.',
+        ],
+      },
+      {
+        role: 'Freelance Full-Stack Web Developer',
+        company: 'Independent',
+        location: 'Remote',
+        date: 'Jan 2025 — Present',
+        description: 'Design and develop full-stack web applications and digital solutions.',
+        bullets: [
+          'Develop applications using C#, ASP.NET Core, React and PostgreSQL.',
+          'Build RESTful APIs and backend services following Clean Architecture and SOLID principles.',
+          'Implement authentication, role-based access control and secure application features.',
+          'Deploy and maintain cloud-hosted applications using Microsoft Azure.',
+        ],
+      },
+      {
+        role: 'IT Tutor',
+        company: 'IIE Varsity College',
+        location: 'Cape Town, South Africa',
+        date: 'Jan 2024 — Dec 2024',
+        description: 'Provided academic and technical support to students in information technology and programming.',
+        bullets: [
+          'Assisted students with programming concepts and practical exercises.',
+          'Supported debugging, problem-solving and application development assignments.',
+          'Helped students strengthen their technical understanding.',
+        ],
+      },
+    ],
+
+    projectsLabel: 'SELECTED WORK',
+    projectsTitle: 'Projects & contributions',
+    projectsSubtitle: 'A selection of digital projects and initiatives I have contributed to.',
+    roleLabel: 'MY CONTRIBUTION',
+    openProject: 'Visit project',
+    projects: [
+      {
+        name: 'Dyakana',
+        type: 'Business / Corporate Website',
+        role: 'Full Development',
+        desc: 'A corporate website developed to establish a professional digital presence and communicate the business offering.',
+        url: 'https://2flx3wu.short.gy/Dyakana',
+        image: '/images/dyakana.png',
+        tag: 'WEB DEVELOPMENT',
+      },
+      {
+        name: 'Kipido Repairs',
+        type: 'Business Website',
+        role: 'Full Development',
+        desc: 'A business website developed to showcase services and provide customers with an accessible online presence.',
+        url: 'https://2flx3wu.short.gy/KipidoRepairs',
+        image: '/images/kipido-repairs.png',
+        tag: 'WEB DEVELOPMENT',
+      },
+      {
+        name: 'MaterFamilia',
+        type: 'Digital Transformation Initiative',
+        role: 'Technical Project Management',
+        desc: 'Contributed to the technical project management and coordination of a digital initiative.',
+        url: 'https://2flx3wu.short.gy/materfamilia',
+        image: '/images/materfamilia.png',
+        tag: 'PROJECT MANAGEMENT',
+      },
+      {
+        name: 'Perfuma Angola',
+        type: 'Digital Sales Platform',
+        role: 'Business & Technical Strategy',
+        desc: 'Contributed to business and technical strategy, supporting the development of a digital sales platform.',
+        url: 'https://perfuma-angola.com/',
+        image: '/images/perfuma-angola.png',
+        tag: 'DIGITAL STRATEGY',
+      },
+    ],
+
+    skillsLabel: 'CAPABILITIES',
+    skillsTitle: 'Skills & technologies',
+    skillGroups: [
+      {
+        title: 'Development',
+        skills: ['C#', 'JavaScript', 'TypeScript', 'SQL', 'React', 'ASP.NET Core', 'Node.js', 'REST APIs', 'HTML', 'CSS'],
+      },
+      {
+        title: 'Engineering & Tools',
+        skills: ['Clean Architecture', 'SOLID', 'OOP', 'PostgreSQL', 'Microsoft Azure', 'Git', 'GitHub Actions', 'CI/CD', 'JWT', 'RBAC'],
+      },
+      {
+        title: 'IT Implementation & PMO',
+        skills: ['Technical Implementation', 'Infrastructure Configuration', 'Testing & Validation', 'Troubleshooting', 'Documentation', 'Project Coordination', 'Risk Monitoring'],
+      },
+    ],
+
+    educationTitle: 'Education',
+    education: [
+      {
+        qualification: 'Bachelor of Computer and Information Sciences in Application Development',
+        institution: 'IIE Varsity College',
+        location: 'Cape Town, South Africa',
+        date: '2022 — 2024',
+      },
+      {
+        qualification: 'High School Diploma',
+        institution: 'Abbotts College',
+        location: 'Cape Town, South Africa',
+        date: '2017 — 2018',
+      },
+    ],
+    languagesTitle: 'Languages',
+    languages: [
+      { name: 'Portuguese', level: 'Native' },
+      { name: 'English', level: 'Fluent · C2' },
+    ],
+
+    contactTitle: 'Let’s build something meaningful.',
+    contactSub: 'Have a project, opportunity or idea? I would be glad to hear from you.',
+    email: 'Send me an email',
+    phoneLabel: 'Call me',
+    whatsappLabel: 'WhatsApp',
+    footer: 'Designed & developed by Miguel Almeida.',
+  },
+
+  pt: {
+    nav: ['Sobre', 'Experiência', 'Projectos', 'Competências', 'Contacto'],
+    eyebrow: 'TECNOLOGIA · IMPLEMENTAÇÃO · EXECUÇÃO',
+    headline: 'Desenvolver tecnologia.\nCriar soluções.',
+    intro: 'Sou Miguel Almeida — um profissional multidisciplinar de TI que combina desenvolvimento de software, implementação tecnológica e suporte à execução de projectos.',
+    cta: 'Explorar projectos',
+    contact: 'Entrar em contacto',
+    location: 'Luanda, Angola',
+    available: 'Aberto a oportunidades relevantes',
+
+    aboutLabel: 'SOBRE MIM',
+    aboutTitle: 'Tecnologia com capacidade de execução.',
+    aboutText: 'O meu percurso combina desenvolvimento de software, implementação técnica e execução de projectos. A minha formação e experiência profissional na África do Sul permitiram-me desenvolver uma abordagem prática à resolução de problemas, criação de soluções digitais e apoio a projectos tecnológicos.',
+    aboutText2: 'Gosto de trabalhar em diferentes áreas da tecnologia — desde o desenvolvimento de aplicações e websites à implementação de infra-estruturas, coordenação de actividades e acompanhamento de projectos.',
+    focusTitle: 'ÁREAS DE ACTUAÇÃO',
+    focus: [
+      { title: 'Desenvolvimento de Software', text: 'Desenvolvimento de aplicações web, APIs e soluções digitais.' },
+      { title: 'Implementação de TI', text: 'Configuração, testes e preparação de infra-estruturas tecnológicas.' },
+      { title: 'Suporte a Projectos', text: 'Apoio à execução, documentação, coordenação e acompanhamento.' },
+    ],
+
+    experienceLabel: 'PERCURSO PROFISSIONAL',
+    experienceTitle: 'Experiência e formação',
+    experience: [
+      {
+        role: 'Técnico de PMO de Nível Intermédio',
+        company: 'SINFIC',
+        location: 'Luanda, Angola',
+        date: 'Jul 2026 — Presente',
+        description: 'Assumo maior autonomia e responsabilidade nas actividades de implementação técnica e no suporte à execução de projectos.',
+        bullets: [
+          'Configuração, preparação e validação de infra-estruturas de rede e equipamentos de comunicação.',
+          'Execução de testes técnicos, resolução de problemas e avaliação da prontidão dos equipamentos antes da implementação.',
+          'Elaboração de procedimentos técnicos, guias de instalação e documentação para utilizadores.',
+          'Acompanhamento de actividades, marcos, dependências, riscos e entregáveis dos projectos.',
+        ],
+      },
+      {
+        role: 'Técnico Júnior de PMO',
+        company: 'SINFIC',
+        location: 'Luanda, Angola',
+        date: 'Mai 2026 — Jul 2026',
+        description: 'Apoio à execução de actividades de projectos tecnológicos, contribuindo para a implementação técnica e documentação.',
+        bullets: [
+          'Apoio à configuração, preparação e implementação de equipamentos.',
+          'Suporte à realização de testes técnicos e verificação de conectividade.',
+          'Contribuição para a documentação de instalação e instruções para utilizadores.',
+          'Apoio ao acompanhamento do progresso e dos entregáveis dos projectos.',
+        ],
+      },
+      {
+        role: 'Programador Web Full-Stack Freelancer',
+        company: 'Independente',
+        location: 'Remoto',
+        date: 'Jan 2025 — Presente',
+        description: 'Concepção e desenvolvimento de aplicações web full-stack e soluções digitais.',
+        bullets: [
+          'Desenvolvimento de aplicações com C#, ASP.NET Core, React e PostgreSQL.',
+          'Criação de APIs REST e serviços backend seguindo os princípios Clean Architecture e SOLID.',
+          'Implementação de autenticação, controlo de acesso baseado em funções e funcionalidades seguras.',
+          'Implementação e manutenção de aplicações na cloud através do Microsoft Azure.',
+        ],
+      },
+      {
+        role: 'Tutor de TI',
+        company: 'IIE Varsity College',
+        location: 'Cidade do Cabo, África do Sul',
+        date: 'Jan 2024 — Dez 2024',
+        description: 'Prestação de apoio académico e técnico a estudantes nas áreas de tecnologias de informação e programação.',
+        bullets: [
+          'Apoio aos estudantes na compreensão de conceitos de programação e exercícios práticos.',
+          'Suporte à resolução de erros, análise de problemas e trabalhos de desenvolvimento de aplicações.',
+          'Reforço da compreensão técnica dos estudantes.',
+        ],
+      },
+    ],
+
+    projectsLabel: 'TRABALHOS SELECCIONADOS',
+    projectsTitle: 'Projectos e contribuições',
+    projectsSubtitle: 'Uma selecção de projectos digitais e iniciativas em que participei.',
+    roleLabel: 'A MINHA CONTRIBUIÇÃO',
+    openProject: 'Visitar projecto',
+    projects: [
+      {
+        name: 'Dyakana',
+        type: 'Website Empresarial / Institucional',
+        role: 'Desenvolvimento Integral',
+        desc: 'Website institucional desenvolvido para estabelecer uma presença digital profissional e comunicar a oferta da empresa.',
+        url: 'https://2flx3wu.short.gy/Dyakana',
+        image: '/images/dyakana.png',
+        tag: 'DESENVOLVIMENTO WEB',
+      },
+      {
+        name: 'Kipido Repairs',
+        type: 'Website Empresarial',
+        role: 'Desenvolvimento Integral',
+        desc: 'Website empresarial desenvolvido para apresentar serviços e proporcionar aos clientes uma presença online acessível.',
+        url: 'https://2flx3wu.short.gy/KipidoRepairs',
+        image: '/images/kipido-repairs.png',
+        tag: 'DESENVOLVIMENTO WEB',
+      },
+      {
+        name: 'MaterFamilia',
+        type: 'Iniciativa de Transformação Digital',
+        role: 'Gestão Técnica de Projecto',
+        desc: 'Participação na gestão técnica e coordenação de uma iniciativa de transformação digital.',
+        url: 'https://2flx3wu.short.gy/materfamilia',
+        image: '/images/materfamilia.png',
+        tag: 'GESTÃO DE PROJECTOS',
+      },
+      {
+        name: 'Perfuma Angola',
+        type: 'Plataforma Digital de Vendas',
+        role: 'Estratégia Empresarial e Técnica',
+        desc: 'Contribuição para a estratégia empresarial e técnica, apoiando o desenvolvimento de uma plataforma digital de vendas.',
+        url: 'https://perfuma-angola.com/',
+        image: '/images/perfuma-angola.png',
+        tag: 'ESTRATÉGIA DIGITAL',
+      },
+    ],
+
+    skillsLabel: 'COMPETÊNCIAS',
+    skillsTitle: 'Competências e tecnologias',
+    skillGroups: [
+      {
+        title: 'Desenvolvimento',
+        skills: ['C#', 'JavaScript', 'TypeScript', 'SQL', 'React', 'ASP.NET Core', 'Node.js', 'REST APIs', 'HTML', 'CSS'],
+      },
+      {
+        title: 'Engenharia e Ferramentas',
+        skills: ['Clean Architecture', 'SOLID', 'OOP', 'PostgreSQL', 'Microsoft Azure', 'Git', 'GitHub Actions', 'CI/CD', 'JWT', 'RBAC'],
+      },
+      {
+        title: 'Implementação de TI e PMO',
+        skills: ['Implementação Técnica', 'Configuração de Infra-estruturas', 'Testes e Validação', 'Resolução de Problemas', 'Documentação', 'Coordenação de Projectos', 'Monitorização de Riscos'],
+      },
+    ],
+
+    educationTitle: 'Formação académica',
+    education: [
+      {
+        qualification: 'Licenciatura em Ciências Informáticas e de Computação — Desenvolvimento de Aplicações',
+        institution: 'IIE Varsity College',
+        location: 'Cidade do Cabo, África do Sul',
+        date: '2022 — 2024',
+      },
+      {
+        qualification: 'Ensino Secundário',
+        institution: 'Abbotts College',
+        location: 'Cidade do Cabo, África do Sul',
+        date: '2017 — 2018',
+      },
+    ],
+    languagesTitle: 'Idiomas',
+    languages: [
+      { name: 'Português', level: 'Nativo' },
+      { name: 'Inglês', level: 'Fluente · C2' },
+    ],
+
+    contactTitle: 'Vamos construir algo com impacto.',
+    contactSub: 'Tens um projecto, uma oportunidade ou uma ideia? Terei todo o gosto em conversar.',
+    email: 'Enviar email',
+    phoneLabel: 'Ligar',
+    whatsappLabel: 'WhatsApp',
+    footer: 'Desenhado e desenvolvido por Miguel Almeida.',
+  },
+}
