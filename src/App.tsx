@@ -5,6 +5,7 @@ import {
   ArrowUpRight,
   BriefcaseBusiness,
   Code2,
+  Download,
   ExternalLink,
   Github,
   Globe2,
@@ -128,6 +129,26 @@ export default function App() {
                   {t.contact}
                   <ArrowRight size={17} />
                 </button>
+              </div>
+
+              <div className="hero-actions hero-cv-actions">
+                <a
+                  className="btn btn-outline"
+                  href="/CV/CV_Miguel_Almeida_EN.pdf"
+                  download="CV_Miguel_Almeida_EN.pdf"
+                >
+                  {t.cvEnglish}
+                  <Download size={17} />
+                </a>
+
+                <a
+                  className="btn btn-outline"
+                  href="/CV/CV_Miguel_Almeida_PT.pdf"
+                  download="CV_Miguel_Almeida_PT.pdf"
+                >
+                  {t.cvPortuguese}
+                  <Download size={17} />
+                </a>
               </div>
 
               <div className="hero-meta">

@@ -9,6 +9,8 @@ export const content = {
     intro: 'I am Miguel Almeida — a multidisciplinary IT professional connecting software development, technology implementation and project delivery.',
     cta: 'Explore my work',
     contact: 'Get in touch',
+    cvEnglish: 'Download CV (EN)',
+    cvPortuguese: 'Download CV (PT)',
     location: 'Based in Luanda, Angola',
     available: 'Open to meaningful opportunities',
 
@@ -200,6 +202,8 @@ export const content = {
     intro: 'Sou Miguel Almeida — um profissional multidisciplinar de TI que combina desenvolvimento de software, implementação tecnológica e suporte à execução de projectos.',
     cta: 'Explorar projectos',
     contact: 'Entrar em contacto',
+    cvEnglish: 'Descarregar CV (EN)',
+    cvPortuguese: 'Descarregar CV (PT)',
     location: 'Luanda, Angola',
     available: 'Aberto a oportunidades relevantes',
 
