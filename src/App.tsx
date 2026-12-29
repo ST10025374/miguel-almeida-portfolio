@@ -20,8 +20,6 @@ import {
 
 import { content, type Language } from './data/content'
 
-type Project = (typeof content.en.projects)[number]
-
 export default function App() {
   const [lang, setLang] = useState<Language>('en')
   const [menuOpen, setMenuOpen] = useState(false)
